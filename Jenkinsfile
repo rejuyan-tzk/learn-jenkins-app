@@ -36,7 +36,7 @@ pipeline {
             steps {
                 sh '''
                 test -f build/index.html
-                npm test
+                CI=true npm test
                 echo "Finished"
                 '''
             }
