@@ -28,7 +28,7 @@ pipeline {
         stage('Test') {
             steps {
                 sh '''
-                test -f build/index.htmls
+                test -f build/index.html
                 echo "Finished"
                 '''
             }
