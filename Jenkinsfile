@@ -29,6 +29,7 @@ pipeline {
             steps {
                 sh '''
                 test -f build/index.htmls
+                echo "Finished"
                 '''
             }
         }
